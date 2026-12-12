@@ -1,5 +1,28 @@
 # PEC3_Manovich_Reloaded
 
+## Información de autoría
+
+| Etiqueta | Dato |
+| :--- | :--- |
+| **Autor** | Melquí Medina Ortega |
+| **Grado** | Grado en Multimedia (UOC) |
+| **Asignatura** | Cultura Digital (20.644) |
+| **Universidad** | Universitat Oberta Catalunya |
+| **Curso académico** | 26/27 |
+| **Fecha de entrega** | 1Viernes 18 de diciembre del 2026 |
+| **Licencia** | Creative Commons Atribución-NoComercial-SinObraDerivada 4.0 Internacional (CC BY-NC-ND 4.0) |
+
+## Índice
+
+1. [Introducción](#introducción)
+2. [Google Fotos: la fotografía como medio generativo](#google-fotos-la-fotografía-como-medio-generativo)
+3. [LEGO SMART Play: la construcción física se convierte en una experiencia interactiva](#lego-smart-play-la-construcción-física-se-convierte-en-una-experiencia-interactiva)
+4. [Reflexión final](#reflexión-final)
+5. [Referencias bibliográficas](#referencias-bibliográficas)
+6. [Nota de transparencia en el uso de herramientas de Inteligencia Artificial](#nota-de-transparencia-en-el-uso-de-herramientas-de-inteligencia-artificial)
+7. [Licencia](LICENSE.md)
+8. [Créditos de las imágenes](#créditos-de-las-imágenes)
+   
 ## Introducción
 
 El software ha cambiado nuestra forma de relacionarnos con los medios que utilizamos en la vida cotidiana. La fotografía, los videojuegos, el diseño o incluso los juguetes han incorporado funciones digitales que modifican sus posibilidades y la manera en que interactuamos con ellos. Lev Manovich analiza este fenómeno en _"El software toma el mando"_, donde explica cómo la lógica del software transforma los medios actuales y permite que sus características se combinen para dar lugar a nuevas formas de expresión.
