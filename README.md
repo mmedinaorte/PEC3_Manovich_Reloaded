@@ -72,12 +72,6 @@ OpenAI. (2026). **ChatGPT** (versión GPT-6) [Modelo de lenguaje de gran tamaño
 
 Wired. (2026). **LEGO’s Smart Brick gives the iconic analog toy a new digital brain**. Wired.
 
-## Nota de transparencia en el uso de herramientas de Inteligencia Artificial
-
-Durante la elaboración de este trabajo se ha utilizado la inteligencia artificial como herramienta de apoyo en algunas tareas concretas, principalmente para organizar el esquema inicial del estudio y traducir fragmentos de texto de artículos.
-
-El análisis, las reflexiones, la redacción y el contenido final del trabajo han sido elaborados por mí. Para la revisión ortográfica del texto se han utilizado las herramientas habituales de corrección de Google Docs y se ha mantenido el formato Markdown para su uso en GitHub.
-
 ## Créditos de las imágenes
 
 **Figura 1. Google Fotos**
@@ -91,3 +85,10 @@ Fuente: Google (2025).
 LEGO SMART Play: SMART Brick y componentes del sistema de juego interactivo.  
 Fuente: The LEGO Group (2026).  
 [Consultar imagen y publicación original](https://www.lego.com/en-us/aboutus/news/2026/december/lego-smart-play-announcement).
+
+## Nota de transparencia en el uso de herramientas de Inteligencia Artificial
+
+Durante la elaboración de este trabajo se ha utilizado la inteligencia artificial como herramienta de apoyo en algunas tareas concretas, principalmente para organizar el esquema inicial del estudio y traducir fragmentos de texto de artículos.
+
+El análisis, las reflexiones, la redacción y el contenido final del trabajo han sido elaborados por mí. Para la revisión ortográfica del texto se han utilizado las herramientas habituales de corrección de Google Docs y se ha mantenido el formato Markdown para su uso en GitHub.
+
