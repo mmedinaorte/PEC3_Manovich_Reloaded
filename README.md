@@ -9,6 +9,7 @@
 | **Asignatura** | Cultura Digital (20.644) |
 | **Universidad** | Universitat Oberta Catalunya |
 | **Curso académico** | 26/27 |
+| **Actividad** | PEC 3 |
 | **Fecha de entrega** | 1Viernes 18 de diciembre del 2026 |
 | **Licencia** | Creative Commons Atribución-NoComercial-SinObraDerivada 4.0 Internacional (CC BY-NC-ND 4.0) |
 
